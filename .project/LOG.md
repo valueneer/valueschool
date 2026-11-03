@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-11-03 — Auswertung Lippstadt: Eltern im Reiter Schule, keine Ebenen mehr
+
+- Reiter Schule: Eltern als dritte Gruppe in allen Blöcken (Leitwerte, Was alle drei verbindet, Jeder Wert auf einen Blick mit Umschalter, Wertefamilien, Wo die Gewichte auseinandergehen, Tabelle). Die Karte „Die Eltern dazu“ ist darin aufgegangen.
+- Leitwerte mit Kartenwerten gelesen: fett, was das Kollegium selbst genannt hat; normal, was als Vorschlag ergänzt ist (Zuordnung `LW_ERG` im Patch-Skript).
+- REGEL Hendrik 03.11.2026: In Gruppendarstellungen wird nie nach Lebenswert, Superkräften und Grundwerten unterschieden, das gehört in den Wertekompass. „Die wichtigsten Werte“ (Schüler, Eltern) zeigt jetzt Anteile über alle acht Werte, das Familien-Detail hat kein „Als wichtigster Wert“ mehr.
+- Elterndaten Stand 03.11.2026, 109 Eltern, nur als Summen in der Seite.
+- Mobil: Reiter brechen um, Seite 390 px breit.
+- Auditor: Freigabe mit Auflagen, Auflagen eingelöst, zweite Prüfung Freigabe.
+- Erzeugt mit `patch_schule_eltern.py` aus der Live-Fassung; Skript im Claude-Ordner unter `Projects/Value School/wertetest/auswertung/`.
+- Offen, eigene Aufgabe: Die Seite enthält die 346 Schüler einzeln mit Jahrgang, Zug und Geschlecht, das Repo ist öffentlich. Hendrik entscheidet, ob das Repo privat wird; danach Schülerdaten auf Summen umbauen.
+
 ## 2026-08-19 (Session 7) — Repo-Identität geklärt, Schreibzugriff steht
 
 **Kein Code angefasst.** Diese Session hat nur aufgeräumt, wo gearbeitet wird.
