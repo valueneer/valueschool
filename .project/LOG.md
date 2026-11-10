@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-11-10 — Alter Minitest leitet auf den neuen Werte-Check
+
+- Neue Datei `_redirects`: `/minitest` und `/minitest/*` gehen mit 301 (erzwungen) auf https://value-school.de/wertecheck/ (Sebastians neue Seite, eingebettete Engine). Wortlaut von Sebastian, über Hendrik.
+- Der alte Minitest bleibt als Dateien im Repo liegen, wird aber nicht mehr ausgeliefert. Letzter Lead dort am 10.07.2026.
+- Nichts außerhalb von `/minitest/` hängt an diesen Dateien (geprüft per Suche).
+
 ## 2026-11-03 — Auswertung Lippstadt: Eltern im Reiter Schule, keine Ebenen mehr
 
 - Reiter Schule: Eltern als dritte Gruppe in allen Blöcken (Leitwerte, Was alle drei verbindet, Jeder Wert auf einen Blick mit Umschalter, Wertefamilien, Wo die Gewichte auseinandergehen, Tabelle). Die Karte „Die Eltern dazu“ ist darin aufgegangen.
