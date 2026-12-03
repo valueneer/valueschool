@@ -9,7 +9,7 @@
 - Andere `valueneer/*`-Repos: gehören auch nicht hierher.
 
 **Sync-Check am Session-Anfang (Pflicht):**
-1. `curl -s -L https://value-school.de/wertetest/ | md5sum` — Online-Hash
+1. `curl -s -L https://wertetest.value-school.de/wertetest/ | md5sum` — Online-Hash (value-school.de selbst liegt nicht mehr auf diesem Netlify-Projekt, siehe Hosting)
 2. `md5sum wertetest/index.html` — Lokal-Hash
 3. Stimmen sie nicht überein, sage Hendrik: "Vorm Anfangen: in GitHub Desktop Fetch + Pull machen." Erst danach an den Code.
 
@@ -73,7 +73,7 @@ Die zweite eigenständige App `wertetest/studie/index.html` ist die Wirksamkeits
 
 - **GitHub**: github.com/valueneer/valueschool (Branch: main)
 - **Hosting**: Netlify (steady-speculoos-56c556), auto-deploy bei Push
-- **Domain**: value-school.de via IONOS (A-Record → 75.2.60.5, CNAME www → Netlify)
+- **Domain**: Dieses Netlify-Projekt antwortet unter **wertetest.value-school.de**. value-school.de selbst liegt seit Herbst 2026 bei Sebastian auf einem eigenen Server (nginx, geprüft 03.12.2026); dort leitet value-school.de/dashboard per 301 auf wertetest.value-school.de/dashboard. Neue Pfade unter value-school.de/… brauchen eine solche Weiterleitung von Sebastian.
 - **Deploy**: GitHub Desktop Push → Netlify zieht in 30–60 Sek nach. Alternativ `deploy.bat`.
 - **Netlify Forms**: Hidden HTML-Form + React fetch POST handler für Kontaktformular
 

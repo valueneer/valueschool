@@ -4,6 +4,14 @@
 
 ---
 
+## 03.12.2026 (Stabschef-Chat)
+
+- Neu: `beispielschule/index.html`, live unter https://wertetest.value-school.de/beispielschule/ . Kopie der Overhagen-Auswertung ohne Schulname, Ort und Schulcode, oben Knopf „Wertetest selbst spielen“ auf /wertetest/. Für Demos an Schulen (Hendrik 03.12. 16:12).
+- CLAUDE.md, Abschnitt Hosting und Sync-Check: value-school.de liegt bei Sebastian (nginx), dieses Projekt antwortet unter wertetest.value-school.de.
+- Offen: Weiterleitung value-school.de/beispielschule → wertetest.value-school.de/beispielschule/ bei Sebastian.
+
+---
+
 ## 2026-11-10 — Alter Minitest leitet auf den neuen Werte-Check
 
 - Neue Datei `_redirects`: `/minitest` und `/minitest/*` gehen mit 301 (erzwungen) auf https://value-school.de/wertecheck/ (Sebastians neue Seite, eingebettete Engine). Wortlaut von Sebastian, über Hendrik.
