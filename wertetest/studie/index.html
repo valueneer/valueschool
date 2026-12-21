@@ -1,6 +1,21 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
+<script>
+/* 21.12.2026 (CTO; ENTSCHEIDUNG Hendrik 21.12.2026, 13:00): Neue Vorher-Befragungen von Schülerinnen und Schülern laufen im neuen
+   Aufbau (Ausgabe schule der Engine, dort gehören die Fragen der Studie zum Spiel). Hier bleiben: die Nachher-Befragung (?phase=post)
+   der Jahrgänge vom Sommer 2026, weil ihre Vorher-Antworten an dem Code von damals hängen, und die Befragung der Lehrkräfte.
+   Mit ?alt=1 bleibt auch die Vorher-Befragung hier. */
+(function () {
+  try {
+    var q = new URL(window.location.href).searchParams;
+    var rolle = (q.get("role") || q.get("rolle") || "").toLowerCase();
+    if (q.get("alt") === "1" || (q.get("phase") || "pre") === "post" || !(rolle === "schueler" || rolle === "schüler")) return;
+    var c = (q.get("schule") || "").trim().toUpperCase();
+    window.location.replace("https://v-code-core.netlify.app/vcode/?config=schule" + (/^[A-Z0-9]{4,32}$/.test(c) ? "&code=" + encodeURIComponent(c) : ""));
+  } catch (e) {}
+})();
+</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Value School — Wertestudie (Uni Osnabrück)</title>

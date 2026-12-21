@@ -1,6 +1,21 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
+<script>
+/* 21.12.2026 (CTO; ENTSCHEIDUNG Hendrik 21.12.2026, 13:00: „baue die schultests bitte auf den neuen aufbau um!“):
+   Der Wertetest der Value School läuft im neuen Aufbau (eine Engine, Ausgabe schule, v-code-core.netlify.app). Wer hier ohne
+   Studien-Übergabe ankommt, geht dorthin weiter; ein Schulcode aus dem Link (?schule=) geht mit.
+   Hier bleibt, wer aus der Studie kommt (?pseudonym=, Nachher-Befragung der Jahrgänge vom Sommer 2026), wer ein altes Ergebnis
+   öffnet (?v=, ?resume=) und wer ?alt=1 anhängt. Nichts an diesem Test ist gelöscht (Architektur-Prinzip in CLAUDE.md). */
+(function () {
+  try {
+    var q = new URL(window.location.href).searchParams;
+    if (q.get("pseudonym") || q.get("v") || q.get("resume") || q.get("alt") === "1") return;
+    var c = (q.get("schule") || "").trim().toUpperCase();
+    window.location.replace("https://v-code-core.netlify.app/vcode/?config=schule" + (/^[A-Z0-9]{4,32}$/.test(c) ? "&code=" + encodeURIComponent(c) : ""));
+  } catch (e) {}
+})();
+</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Valueverse Wertetest</title>
