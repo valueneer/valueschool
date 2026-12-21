@@ -13,7 +13,6 @@
     if (q.get("alt") === "1" || (q.get("phase") || "pre") === "post" || !(rolle === "schueler" || rolle === "schüler")) return;
     var c = (q.get("schule") || q.get("code") || "").trim().toUpperCase();   /* die Studie liest auch ?code= als Schulcode (gedruckter QR-Code Bonn) */
     window.location.replace("https://v-code-core.netlify.app/vcode/?config=schule" + (/^[A-Z0-9]{4,32}$/.test(c) ? "&code=" + encodeURIComponent(c) : ""));
-    try { window.stop(); } catch (e2) {}
   } catch (e) {}
 })();
 </script>

@@ -14,7 +14,6 @@
     if (q.get("pseudonym") || q.get("v") || q.get("resume") || q.get("alt") === "1") return;
     var c = (q.get("schule") || "").trim().toUpperCase();
     window.location.replace("https://v-code-core.netlify.app/vcode/?config=schule" + (/^[A-Z0-9]{4,32}$/.test(c) ? "&code=" + encodeURIComponent(c) : ""));
-    try { window.stop(); } catch (e2) {}
   } catch (e) {}
 })();
 </script>
