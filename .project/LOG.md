@@ -4,6 +4,19 @@
 
 ---
 
+
+## 2026-12-21 — Wertetest und Studie: neue Einstiege gehen in den neuen Aufbau (CTO-Chat, Hendrik 13:00 und 13:23)
+
+**Gemacht (live seit 13:58, im Browser geprüft):**
+- `wertetest/index.html` und `wertetest/studie/index.html` haben oben im `<head>` je ein kleines Skript. Wer ohne Studien-Übergabe kommt, geht weiter zur Engine (`https://v-code-core.netlify.app/vcode/?config=schule`, Schulcode aus `?schule=` geht mit; die Studie nimmt auch `?code=`, so steht es auf dem gedruckten QR-Code Bonn).
+- Hier bleibt: `?pseudonym=` (Übergabe aus der Studie), `?v=`, `?resume=`, die Nachher-Befragung (`?phase=post`), die Befragung der Lehrkräfte, und alles mit `?alt=1`. Der Admin-Zugang auf der Startseite des Tests ist damit nur noch über `/wertetest/?alt=1` zu erreichen.
+- Nichts am alten Test ist gelöscht. Die neun `oeff_*`-Türen in der Datenbank haben seit 13:52 eine Bremse je Anschluss und Stunde (Repo valueverse-core, `db/schule/2026-12-21_bremse-alter-schultest.sql`).
+- Ein `window.stop()` nach der Weiterleitung hielt im Browser die Weiterleitung selbst an (live 13:51 bis 13:58), ist wieder raus. Nicht wieder einbauen.
+
+**Offen:** Hendrik klärt, ob die Nachher-Befragung der Jahrgänge vom Sommer 2026 noch kommt. Wenn nicht, können Studien-Seite und alte Türen zu. Stand und Gründe: Claude-Ordner, `Projects/ZENTRALE/UMBAU_wertebasis_arbeitsauftrag.md`, Abschnitt J, Einträge 21.12.2026.
+
+---
+
 ## 03.12.2026 (Stabschef-Chat)
 
 - Neu: `beispielschule/index.html`, live unter https://wertetest.value-school.de/beispielschule/ . Kopie der Overhagen-Auswertung ohne Schulname, Ort und Schulcode, oben Knopf „Wertetest selbst spielen“ auf /wertetest/. Für Demos an Schulen (Hendrik 03.12. 16:12).
