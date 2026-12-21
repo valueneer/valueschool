@@ -6,13 +6,15 @@
    Der Wertetest der Value School läuft im neuen Aufbau (eine Engine, Ausgabe schule, v-code-core.netlify.app). Wer hier ohne
    Studien-Übergabe ankommt, geht dorthin weiter; ein Schulcode aus dem Link (?schule=) geht mit.
    Hier bleibt, wer aus der Studie kommt (?pseudonym=, Nachher-Befragung der Jahrgänge vom Sommer 2026), wer ein altes Ergebnis
-   öffnet (?v=, ?resume=) und wer ?alt=1 anhängt. Nichts an diesem Test ist gelöscht (Architektur-Prinzip in CLAUDE.md). */
+   öffnet (?v=, ?resume=) und wer ?alt=1 anhängt (so kommt man auch zum Admin-Zugang auf der Startseite: /wertetest/?alt=1).
+   Nichts an diesem Test ist gelöscht (Architektur-Prinzip in CLAUDE.md). */
 (function () {
   try {
     var q = new URL(window.location.href).searchParams;
     if (q.get("pseudonym") || q.get("v") || q.get("resume") || q.get("alt") === "1") return;
     var c = (q.get("schule") || "").trim().toUpperCase();
     window.location.replace("https://v-code-core.netlify.app/vcode/?config=schule" + (/^[A-Z0-9]{4,32}$/.test(c) ? "&code=" + encodeURIComponent(c) : ""));
+    try { window.stop(); } catch (e2) {}
   } catch (e) {}
 })();
 </script>
